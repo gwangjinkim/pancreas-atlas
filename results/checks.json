@@ -1,0 +1,762 @@
+{
+  "HPA-2-10": {
+    "HPA": {
+      "N": 395,
+      "islet": 16,
+      "hits": [
+        0,
+        0,
+        1,
+        5
+      ],
+      "acinar25": 20,
+      "AP": 0.04774
+    },
+    "GTEx": {
+      "N": 395,
+      "islet": 16,
+      "hits": [
+        0,
+        0,
+        4,
+        4
+      ],
+      "acinar25": 22,
+      "AP": 0.04257
+    },
+    "Geneformer": {
+      "N": 395,
+      "islet": 16,
+      "hits": [
+        3,
+        3,
+        4,
+        5
+      ],
+      "acinar25": 9,
+      "AP": 0.11572
+    },
+    "Gland ratio": {
+      "N": 395,
+      "islet": 16,
+      "hits": [
+        2,
+        6,
+        8,
+        10
+      ],
+      "acinar25": 8,
+      "AP": 0.18132
+    },
+    "Bulk neighbours": {
+      "N": 395,
+      "islet": 16,
+      "hits": [
+        0,
+        4,
+        9,
+        10
+      ],
+      "acinar25": 4,
+      "AP": 0.11926
+    },
+    "Geneformer 316M": {
+      "N": 395,
+      "islet": 16,
+      "hits": [
+        2,
+        3,
+        5,
+        10
+      ],
+      "acinar25": 9,
+      "AP": 0.15488
+    }
+  },
+  "HPA-2-1": {
+    "HPA": {
+      "N": 395,
+      "islet": 21,
+      "hits": [
+        0,
+        1,
+        2,
+        7
+      ],
+      "acinar25": 20,
+      "AP": 0.06673
+    },
+    "GTEx": {
+      "N": 395,
+      "islet": 21,
+      "hits": [
+        0,
+        0,
+        4,
+        4
+      ],
+      "acinar25": 22,
+      "AP": 0.04727
+    },
+    "Geneformer": {
+      "N": 395,
+      "islet": 21,
+      "hits": [
+        3,
+        3,
+        6,
+        9
+      ],
+      "acinar25": 9,
+      "AP": 0.12998
+    },
+    "Gland ratio": {
+      "N": 395,
+      "islet": 21,
+      "hits": [
+        3,
+        7,
+        10,
+        14
+      ],
+      "acinar25": 8,
+      "AP": 0.22557
+    },
+    "Bulk neighbours": {
+      "N": 395,
+      "islet": 21,
+      "hits": [
+        2,
+        6,
+        12,
+        13
+      ],
+      "acinar25": 4,
+      "AP": 0.21658
+    },
+    "Geneformer 316M": {
+      "N": 395,
+      "islet": 21,
+      "hits": [
+        2,
+        3,
+        6,
+        12
+      ],
+      "acinar25": 9,
+      "AP": 0.15378
+    }
+  },
+  "HPA-5-10": {
+    "HPA": {
+      "N": 395,
+      "islet": 8,
+      "hits": [
+        0,
+        0,
+        1,
+        4
+      ],
+      "acinar25": 20,
+      "AP": 0.0396
+    },
+    "GTEx": {
+      "N": 395,
+      "islet": 8,
+      "hits": [
+        0,
+        0,
+        3,
+        3
+      ],
+      "acinar25": 22,
+      "AP": 0.03647
+    },
+    "Geneformer": {
+      "N": 395,
+      "islet": 8,
+      "hits": [
+        1,
+        1,
+        2,
+        2
+      ],
+      "acinar25": 9,
+      "AP": 0.04042
+    },
+    "Gland ratio": {
+      "N": 395,
+      "islet": 8,
+      "hits": [
+        2,
+        3,
+        3,
+        4
+      ],
+      "acinar25": 8,
+      "AP": 0.1239
+    },
+    "Bulk neighbours": {
+      "N": 395,
+      "islet": 8,
+      "hits": [
+        0,
+        3,
+        6,
+        6
+      ],
+      "acinar25": 4,
+      "AP": 0.08817
+    },
+    "Geneformer 316M": {
+      "N": 395,
+      "islet": 8,
+      "hits": [
+        0,
+        1,
+        3,
+        4
+      ],
+      "acinar25": 9,
+      "AP": 0.04058
+    }
+  },
+  "HPA-2-50": {
+    "HPA": {
+      "N": 395,
+      "islet": 11,
+      "hits": [
+        0,
+        0,
+        1,
+        4
+      ],
+      "acinar25": 20,
+      "AP": 0.03968
+    },
+    "GTEx": {
+      "N": 395,
+      "islet": 11,
+      "hits": [
+        0,
+        0,
+        3,
+        3
+      ],
+      "acinar25": 22,
+      "AP": 0.03225
+    },
+    "Geneformer": {
+      "N": 395,
+      "islet": 11,
+      "hits": [
+        3,
+        3,
+        4,
+        4
+      ],
+      "acinar25": 9,
+      "AP": 0.13483
+    },
+    "Gland ratio": {
+      "N": 395,
+      "islet": 11,
+      "hits": [
+        2,
+        5,
+        7,
+        7
+      ],
+      "acinar25": 8,
+      "AP": 0.17779
+    },
+    "Bulk neighbours": {
+      "N": 395,
+      "islet": 11,
+      "hits": [
+        0,
+        3,
+        8,
+        8
+      ],
+      "acinar25": 4,
+      "AP": 0.10795
+    },
+    "Geneformer 316M": {
+      "N": 395,
+      "islet": 11,
+      "hits": [
+        2,
+        3,
+        4,
+        6
+      ],
+      "acinar25": 9,
+      "AP": 0.16462
+    }
+  },
+  "GTEx-2-10": {
+    "HPA": {
+      "N": 514,
+      "islet": 9,
+      "hits": [
+        0,
+        0,
+        1,
+        5
+      ],
+      "acinar25": 21,
+      "AP": 0.03645
+    },
+    "GTEx": {
+      "N": 514,
+      "islet": 9,
+      "hits": [
+        0,
+        0,
+        4,
+        4
+      ],
+      "acinar25": 22,
+      "AP": 0.03781
+    },
+    "Geneformer": {
+      "N": 514,
+      "islet": 9,
+      "hits": [
+        1,
+        1,
+        1,
+        1
+      ],
+      "acinar25": 11,
+      "AP": 0.03207
+    },
+    "Gland ratio": {
+      "N": 514,
+      "islet": 9,
+      "hits": [
+        2,
+        3,
+        4,
+        5
+      ],
+      "acinar25": 11,
+      "AP": 0.11669
+    },
+    "Bulk neighbours": {
+      "N": 514,
+      "islet": 9,
+      "hits": [
+        0,
+        2,
+        4,
+        4
+      ],
+      "acinar25": 12,
+      "AP": 0.0551
+    },
+    "Geneformer 316M": {
+      "N": 514,
+      "islet": 9,
+      "hits": [
+        0,
+        0,
+        1,
+        1
+      ],
+      "acinar25": 12,
+      "AP": 0.02168
+    }
+  },
+  "GTEx-2-1": {
+    "HPA": {
+      "N": 514,
+      "islet": 9,
+      "hits": [
+        0,
+        0,
+        1,
+        5
+      ],
+      "acinar25": 21,
+      "AP": 0.03645
+    },
+    "GTEx": {
+      "N": 514,
+      "islet": 9,
+      "hits": [
+        0,
+        0,
+        4,
+        4
+      ],
+      "acinar25": 22,
+      "AP": 0.03781
+    },
+    "Geneformer": {
+      "N": 514,
+      "islet": 9,
+      "hits": [
+        1,
+        1,
+        1,
+        1
+      ],
+      "acinar25": 11,
+      "AP": 0.03207
+    },
+    "Gland ratio": {
+      "N": 514,
+      "islet": 9,
+      "hits": [
+        2,
+        3,
+        4,
+        5
+      ],
+      "acinar25": 11,
+      "AP": 0.11669
+    },
+    "Bulk neighbours": {
+      "N": 514,
+      "islet": 9,
+      "hits": [
+        0,
+        2,
+        4,
+        4
+      ],
+      "acinar25": 12,
+      "AP": 0.0551
+    },
+    "Geneformer 316M": {
+      "N": 514,
+      "islet": 9,
+      "hits": [
+        0,
+        0,
+        1,
+        1
+      ],
+      "acinar25": 12,
+      "AP": 0.02168
+    }
+  },
+  "GTEx-5-10": {
+    "HPA": {
+      "N": 514,
+      "islet": 7,
+      "hits": [
+        0,
+        0,
+        1,
+        4
+      ],
+      "acinar25": 21,
+      "AP": 0.02986
+    },
+    "GTEx": {
+      "N": 514,
+      "islet": 7,
+      "hits": [
+        0,
+        0,
+        3,
+        3
+      ],
+      "acinar25": 22,
+      "AP": 0.03248
+    },
+    "Geneformer": {
+      "N": 514,
+      "islet": 7,
+      "hits": [
+        1,
+        1,
+        1,
+        1
+      ],
+      "acinar25": 11,
+      "AP": 0.02943
+    },
+    "Gland ratio": {
+      "N": 514,
+      "islet": 7,
+      "hits": [
+        2,
+        2,
+        2,
+        3
+      ],
+      "acinar25": 11,
+      "AP": 0.10103
+    },
+    "Bulk neighbours": {
+      "N": 514,
+      "islet": 7,
+      "hits": [
+        0,
+        2,
+        4,
+        4
+      ],
+      "acinar25": 12,
+      "AP": 0.06374
+    },
+    "Geneformer 316M": {
+      "N": 514,
+      "islet": 7,
+      "hits": [
+        0,
+        0,
+        1,
+        1
+      ],
+      "acinar25": 12,
+      "AP": 0.01831
+    }
+  },
+  "GTEx-2-50": {
+    "HPA": {
+      "N": 514,
+      "islet": 6,
+      "hits": [
+        0,
+        0,
+        1,
+        4
+      ],
+      "acinar25": 21,
+      "AP": 0.03225
+    },
+    "GTEx": {
+      "N": 514,
+      "islet": 6,
+      "hits": [
+        0,
+        0,
+        3,
+        3
+      ],
+      "acinar25": 22,
+      "AP": 0.02983
+    },
+    "Geneformer": {
+      "N": 514,
+      "islet": 6,
+      "hits": [
+        1,
+        1,
+        1,
+        1
+      ],
+      "acinar25": 11,
+      "AP": 0.03471
+    },
+    "Gland ratio": {
+      "N": 514,
+      "islet": 6,
+      "hits": [
+        1,
+        2,
+        2,
+        3
+      ],
+      "acinar25": 11,
+      "AP": 0.09637
+    },
+    "Bulk neighbours": {
+      "N": 514,
+      "islet": 6,
+      "hits": [
+        0,
+        2,
+        3,
+        3
+      ],
+      "acinar25": 12,
+      "AP": 0.05324
+    },
+    "Geneformer 316M": {
+      "N": 514,
+      "islet": 6,
+      "hits": [
+        0,
+        0,
+        1,
+        1
+      ],
+      "acinar25": 12,
+      "AP": 0.01539
+    }
+  },
+  "HPA-legacy": {
+    "HPA": {
+      "N": 395,
+      "islet": 12,
+      "hits": [
+        0,
+        0,
+        2,
+        5
+      ],
+      "acinar25": 20,
+      "AP": 0.04473
+    },
+    "GTEx": {
+      "N": 395,
+      "islet": 12,
+      "hits": [
+        0,
+        0,
+        2,
+        3
+      ],
+      "acinar25": 20,
+      "AP": 0.0342
+    },
+    "Geneformer": {
+      "N": 395,
+      "islet": 12,
+      "hits": [
+        2,
+        3,
+        5,
+        6
+      ],
+      "acinar25": 4,
+      "AP": 0.10055
+    },
+    "Gland ratio": {
+      "N": 395,
+      "islet": 12,
+      "hits": [
+        3,
+        5,
+        5,
+        7
+      ],
+      "acinar25": 4,
+      "AP": 0.18744
+    },
+    "Bulk neighbours": {
+      "N": 395,
+      "islet": 12,
+      "hits": [
+        1,
+        4,
+        7,
+        7
+      ],
+      "acinar25": 4,
+      "AP": 0.13668
+    },
+    "Geneformer 316M": {
+      "N": 395,
+      "islet": 12,
+      "hits": [
+        1,
+        2,
+        6,
+        7
+      ],
+      "acinar25": 5,
+      "AP": 0.07718
+    }
+  },
+  "GTEx-legacy": {
+    "HPA": {
+      "N": 514,
+      "islet": 9,
+      "hits": [
+        0,
+        0,
+        2,
+        4
+      ],
+      "acinar25": 20,
+      "AP": 0.03256
+    },
+    "GTEx": {
+      "N": 514,
+      "islet": 9,
+      "hits": [
+        0,
+        0,
+        2,
+        3
+      ],
+      "acinar25": 20,
+      "AP": 0.02713
+    },
+    "Geneformer": {
+      "N": 514,
+      "islet": 9,
+      "hits": [
+        1,
+        2,
+        2,
+        2
+      ],
+      "acinar25": 3,
+      "AP": 0.04843
+    },
+    "Gland ratio": {
+      "N": 514,
+      "islet": 9,
+      "hits": [
+        2,
+        2,
+        3,
+        5
+      ],
+      "acinar25": 8,
+      "AP": 0.09914
+    },
+    "Bulk neighbours": {
+      "N": 514,
+      "islet": 9,
+      "hits": [
+        0,
+        2,
+        4,
+        4
+      ],
+      "acinar25": 2,
+      "AP": 0.05715
+    },
+    "Geneformer 316M": {
+      "N": 514,
+      "islet": 9,
+      "hits": [
+        0,
+        0,
+        1,
+        3
+      ],
+      "acinar25": 4,
+      "AP": 0.02961
+    }
+  },
+  "leave_one_seed_out_hits25": [
+    3,
+    2,
+    2,
+    2,
+    4,
+    4,
+    3,
+    4,
+    3,
+    4,
+    4,
+    3,
+    4,
+    3,
+    3,
+    3
+  ],
+  "eligible": 12317,
+  "union": 689
+}

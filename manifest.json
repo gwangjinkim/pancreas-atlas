@@ -1,0 +1,20 @@
+{
+  "sha256": {
+    "rna_tissue_hpa.tsv.zip": "275225cf5f2425ce71c574cd1b3f3debea1a5d4069728d8fef0c320e40138832",
+    "rna_single_cell_type.tsv.zip": "2fdc5094f0182400e6a611ddf66b1251a4c703e45ae0ef72196fae62452160de",
+    "rna_tissue_gtex.tsv.zip": "939bcd2f34b5572094bc13e4e87da46c910a02b280b4e5e72b8c1acc35bef63b",
+    "tokens.bin": "67c445f4385127adfc48dcc072320cd65d6822829bf27dd38070e6e787bc597f",
+    "vectors.bin": "781bfd66c05a3a33daecf7e8c78710e8f13613c28ba463a18bd691c6041e439f",
+    "legacy.zip": "f2a3d78fde72902dc8dde79689f512b972b7863160d1cd45382a7bd27e6349c2",
+    "wide.bin": "129e2444eeaef1010543bd1be561fdb0897b31e4a83b1595d17f24fd7fb01fe0"
+  },
+  "urls": {
+    "rna_tissue_hpa.tsv.zip": "https://www.proteinatlas.org/download/tsv/rna_tissue_hpa.tsv.zip",
+    "rna_single_cell_type.tsv.zip": "https://www.proteinatlas.org/download/tsv/rna_single_cell_type.tsv.zip",
+    "rna_tissue_gtex.tsv.zip": "https://www.proteinatlas.org/download/tsv/rna_tissue_gtex.tsv.zip",
+    "tokens.bin": "https://huggingface.co/ctheodoris/Geneformer/resolve/1f7fbae4e469a5f4f1af8c111a529cfe1b3829f5/geneformer/token_dictionary_gc104M.pkl",
+    "vectors.bin": "https://huggingface.co/ctheodoris/Geneformer/resolve/1f7fbae4e469a5f4f1af8c111a529cfe1b3829f5/Geneformer-V2-104M/model.safetensors",
+    "legacy.zip": "https://v23.proteinatlas.org/download/rna_single_cell_type.tsv.zip",
+    "wide.bin": "https://huggingface.co/ctheodoris/Geneformer/resolve/1f7fbae4e469a5f4f1af8c111a529cfe1b3829f5/Geneformer-V2-316M/model.safetensors"
+  }
+}
